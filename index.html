@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Happy 1 Month Anniversary</title>
+</head>
+<body>
+    
+</body>
+</html><canvas id="fireworksCanvas"></canvas>
+
+<h1 class="glitter">Happy 1 Month Anniversary, My Love </h1>
+<p class="glitter">M❤️M</p>
+
+<nav>
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('photos')">Photos</button>
+    <button onclick="showSection('reasons')">Why I Love You</button>
+    <button onclick="showSection('promises')">Promises</button>
+    <button onclick="showSection('surprise')">Surprise</button>
+    <button onclick="showSection('countdownSection')">Countdown</button>
+    <button onclick="showSection('timeline')">Our Love Timeline</button>
+    <button onclick="toggleNight()">Night Mode</button>
+
+</nav>
+
+<!-- HOME -->
+<section id="home" class="active">
+    <p class="glitter">Every moment with you feels magical, Mila & Mathias.</p>
+    <p>Thank you for this beautiful first month together. This is just the beginning of our story.</p>
+    <p>With love, Mila ❤️</p>
+    <audio id="music" loop>
+    <source src="next-to-you.mp3" type="audio/mp3">
+</audio>
+
+<button class="music-button" onclick="document.getElementById('music').play(); this.style.display='none';">
+    🎶 Click to listen to our music,my little bear 💗
+</button>
+</section>
+
+<!-- PHOTOS -->
+<section id="photos">
+    <h2 class="glitter">Our Memories — Mila & Mathias</h2>
+    <div class="photos-container">
+        <div class="frame"><img src="photo1.jpg" alt="Mila & Mathias Photo 1"></div>
+        <div class="frame"><img src="photo2.jpg" alt="Mila & Mathias Photo 2"></div>
+        <div class="frame"><img src="photo3.jpg" alt="Mila & Mathias Photo 3"></div>
+        <div class="frame"><img src="photo4.jpg" alt="Mila & Mathias Photo 4"></div>
+        <div class="frame"><img src="photo5.jpg" alt="Mila & Mathias Photo 5"></div>
+        <div class="frame"><img src="photo6.jpg" alt="Mila & Mathias Photo 6"></div>
+    </div>
+    <p>Captured moments that make my heart smile 💕</p>
+</section>
+
+<!-- WHY I LOVE YOU -->
+<section id="reasons">
+    <h2 class="glitter">Why I Love You, Mathias</h2>
+    <p>💗 You make me laugh in the sweetest way.</p>
+    <p>💗 You care about me more than I ever imagined.</p>
+    <p>💗 You make me feel safe, loved, and understood.</p>
+    <p>💗 You are my favorite person, my comfort, my home.</p>
+    <p>💗 You are everything I ever wished for and more.</p>
+     <p>💗 You make me excited for the future in a way I’ve never felt before.</p>
+    <p>— Mila 💞</p>
+</section>
+
+<!-- PROMISES -->
+<section id="promises">
+    <h2 class="glitter">Promises For You, Mathias</h2>
+    <p>💞 I promise to always support your dreams.</p>
+    <p>💞 I promise to listen to you, even in the quiet moments.</p>
+    <p>💞 I promise to hold your hand through good days and bad days.</p>
+    <p>💞 I promise to choose you, again and again, every single day.</p>
+    <p>💞 I promise to love you with all my heart, always.</p>
+    <p>— Mila 💗</p>
+</section>
+
+<!-- SURPRISE -->
+<section id="surprise">
+    <h2 class="glitter">Special Surprises for Mila & Mathias</h2>
+    <button class="surprise-btn" onclick="openLetter()">Open the Giant Love Letter</button>
+    <br>
+    <button class="surprise-btn" onclick="explodeHearts()">Heart Explosion</button>
+    <br>
+    <button class="surprise-btn" onclick="startFireworks()">Pink Fireworks</button>
+</section>
+
+
+<!-- COUNTDOWN -->
+<section id="countdownSection">
+    <h2 class="glitter">Countdown to Our Next Month Together</h2>
+    <p id="countdown"></p>
+    <p>Counting the days until our next chapter together 💞 </p>
+</section>
+
+<!-- GIANT LETTER -->
+<div class="big-letter" id="bigLetter">
+    <h2>To My Love, Mathias 💗</h2>
+    <p>Sometimes I stop and think about how everything between us began… every little conversation, every detail, every moment that seemed so simple at the time but slowly pulled me closer to you in a way I had never felt before. And now, after this first month together, I can see just how much you’ve become a part of me.
+
+You are the calm in the middle of my day, the smile that appears without me noticing, the embrace that always feels like the safest place in the world. I love the way you take care of me, the way you look at me, the way you make even the simplest things feel special. With you, everything feels lighter, brighter, and more meaningful.
+
+I am so grateful to God for bringing you into my life. Truly. You’ve helped me see things I had never seen before — especially when it comes to the future. With you, I can imagine things I never imagined for myself. I want to build a future with you, a future that belongs to us, full of dreams, achievements, and moments that only we will understand.
+
+I hope we can reach all of our dreams together. I hope we get to discover the world side by side, with patience, laughter, love, and this connection that feels so uniquely ours. This first month has been so special… so soft, so intense, so full of us.
+
+And there’s something I adore about us: the way we fit into each other’s lives so naturally. The way you make me feel chosen, safe, loved. And the way I can be completely myself with you — no fear, no doubt, no pretending. What we have is rare, beautiful, and real. And it’s one of the best things that has ever happened to me.
+
+I love you with everything I am, Mathias. Today, tomorrow, and always.
+
+    </p>
+    <p>Forever yours, Mila ❤️</p>
+    <button class="close-btn" onclick="closeLetter()">Close</button>
+</div>
+
+<!--TIMELINE-->
+<section id ="timeline">
+    <h2 class="glitter">Our Love Timeline</h2>
+        <p>💞 2024 — When it all quietly began</p>
+        <p>We followed each other without knowing how important we would become in each other’s lives.</p>
+    <br>
+        <p>💗 September 23, 2025 — Our first real conversation  </p>
+        <p>A simple message… and suddenly everything started to feel different. That day, something beautiful began.</p>
+<br>
+    <p>💗 November 1, 2025 — Our first time seeing each other  </p>
+    <p>The day our eyes met in person.
+The day everything felt real.</p>
+<br>
+
+<p>💗  November 21, 2025 — The moment that changed everything</p>
+<p>Our first kiss.
+Soft, sweet, unforgettable.
+The beginning of “us.”</p>
+<br>
+
+<p>💝February 14, 2026 — The day you asked me to be yours  </p>
+<p>On Valentine’s Day, you made my heart the happiest it has ever been.
+The day our story officially became love.</p>
+
+    <p>💘 Forever<p>
+        <p>More memories will be added as our love story continues to grow.</p>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
